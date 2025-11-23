@@ -1,0 +1,59 @@
+/* === Luxury Background === */
+body {
+  background: linear-gradient(135deg, #f6e6ff, #f9f9f9);
+  font-family: "Poppins", sans-serif;
+}
+
+/* === Container === */
+.lux-container {
+  max-width: 900px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+/* === Title === */
+.lux-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: #5c2b8a;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* === Grid Layout === */
+.lux-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+/* === User Card === */
+.lux-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0px 8px 20px rgba(120, 51, 190, 0.15);
+  border: 1px solid rgba(120, 51, 190, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.lux-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 12px 30px rgba(120, 51, 190, 0.25);
+}
+
+/* === User Name === */
+.lux-name {
+  font-size: 20px;
+  color: #5c2b8a;
+  margin-bottom: 10px;
+}
+
+/* === Loader === */
+.loader {
+  margin-top: 100px;
+  text-align: center;
+  font-size: 20px;
+  color: #5c2b8a;
+  font-weight: bold;
+}
